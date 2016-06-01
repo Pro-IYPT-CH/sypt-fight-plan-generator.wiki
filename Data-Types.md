@@ -51,12 +51,12 @@
 **Team**
 * (ID)
 * Name (max. 40 Characters)
-* Members [Array of Participants] (length between 2 and 4)
+* Members \[Array of Participants\] (length between 2 and 4)
 
 **Jury**
 * (ID)
-* Chair [Single Juror]
-* Members [Array of Jurors] (min: 4)
+* Chair \[Single Juror]
+* Members \[Array of Jurors\] (min: 4)
 
 **Problem**
 * (ID)
@@ -77,15 +77,15 @@
 * StartDate
 * EndDate
 * Venue
-* Rounds [Array of Rounds] (usually 3)
-* FinalRound [Single Round]
-* TeamPoints [KeyValue] (Key:Team, Value: Sum of points)
-* ParticipantPoints [KeyValue] (Key:Participant, Value: Sum of points)
-* ParticipantPresence  [KeyValue] (Key: Participant ID, Value: Array of TimeSlots)
-* JurorPresence  [KeyValue] (Key: Juror ID, Value: Array of TimeSlots)
-* StaffPresence  [KeyValue] (Key: Staff ID, Value: Array of TimeSlots)
-* Teams [Array of Teams]
-* ProblemAssignment [KeyValue] (Key: Participant ID, Value: Problem ID)
+* Rounds \[Array of Rounds\] (usually 3)
+* FinalRound \[Single Round]
+* TeamPoints \[KeyValue\] (Key:Team, Value: Sum of points)
+* ParticipantPoints \[KeyValue\] (Key:Participant, Value: Sum of points)
+* ParticipantPresence  \[KeyValue\] (Key: Participant ID, Value: Array of TimeSlots)
+* JurorPresence  \[KeyValue\] (Key: Juror ID, Value: Array of TimeSlots)
+* StaffPresence  \[KeyValue\] (Key: Staff ID, Value: Array of TimeSlots)
+* Teams \[Array of Teams]
+* ProblemAssignment \[KeyValue\] (Key: Participant ID, Value: Problem ID)
 
 **TimeSlot**
 * (ID)
@@ -94,24 +94,24 @@
 
 **Round**
 * (ID)
-* Fights [Array of Fights]
-* TimeSlots [KeyValue]
+* Fights \[Array of Fights]
+* TimeSlots \[KeyValue]
 * RoundNumber (Unique within tournament, starts at 1)
 * isFinal
 
 **Fight**
 * (ID)
 * Teams \[Array of Teams\] (two to four)
-* Stages [Array of Stages] 
-* Jury [Single Jury]
-* Room [Single Room]
-* FightAssistant [Single Staff]
+* Stages \[Array of Stages\] 
+* Jury \[Single Jury]
+* Room \[Single Room]
+* FightAssistant \[Single Staff]
 
 **Stage**
 * (ID)
-* Reporter [Single Participant]
-* Opponent [Single Participant]
-* Reviewer [Single Participant]
-* ReporterGrades [KeyValue] (Key:JurorID, Value:1-10)
-* OpponentGrades [KeyValue] (Key:JurorID, Value:1-10)
-* ReviewerGrades [KeyValue] (Key:JurorID, Value:1-10)
+* Reporter \[Single Participant]
+* Opponent \[Single Participant]
+* Reviewer \[Single Participant]
+* ReporterGrades \[KeyValue\] (Key:JurorID, Value:1-10)
+* OpponentGrades \[KeyValue\] (Key:JurorID, Value:1-10)
+* ReviewerGrades \[KeyValue\] (Key:JurorID, Value:1-10)
