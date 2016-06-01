@@ -96,12 +96,12 @@
 * (ID)
 * Fights [Array of Fights]
 * TimeSlots [KeyValue]
-* RoundNumber (Unqiue within tournament, starts at 1)
+* RoundNumber (Unique within tournament, starts at 1)
 * isFinal
 
 **Fight**
 * (ID)
-* Teams [Array of Teams] (two to four)
+* Teams \[Array of Teams\] (two to four)
 * Stages [Array of Stages] 
 * Jury [Single Jury]
 * Room [Single Room]
