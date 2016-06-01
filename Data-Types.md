@@ -35,7 +35,7 @@
 * FirstName (Static: Däneli)
 * LastName (Static: Keller)
 * Gender (Static: Unclear)
-* Email (Static: daniel.keller@sypt.ch)
+* Email (Static: dk@sypt.ch)
 * Food (Static: Meat Only)
 * PossibleFA (Static: false)
 * Function (Static: all)
