@@ -70,6 +70,8 @@
 * Rounds [Array of Rounds] (usually 3)
 * FinalRound [Single Round]
 * ProblemAssignment [KeyValue]
+* TeamPoints [KeyValue] (Key:Team, Value: Sum of points)
+* ParticipantPoints [KeyValue] (Key:Participant, Value: Sum of points)
 
 **TimeSlot**
 * (ID)
