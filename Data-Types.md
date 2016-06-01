@@ -85,7 +85,6 @@
 * JurorPresence  [KeyValue] (Key: Juror ID, Value: Array of TimeSlots)
 * StaffPresence  [KeyValue] (Key: Staff ID, Value: Array of TimeSlots)
 * Teams [Array of Teams]
-* Problems [Array of Problems]
 * ProblemAssignment [KeyValue] (Key: Participant ID, Value: Problem ID)
 
 **TimeSlot**
