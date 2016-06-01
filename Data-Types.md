@@ -30,6 +30,16 @@
 * PossibleFA
 * Function
 
+**Dani**
+* (ID)
+* FirstName (Static: Däneli)
+* LastName (Static: Keller)
+* Gender (Static: Unclear)
+* Email (Static: daniel.keller@sypt.ch)
+* Food (Static: Meat Only)
+* PossibleFA (Static: false)
+* Function (Static: all)
+
 **OtherPerson**
 * (ID)
 * FirstName
