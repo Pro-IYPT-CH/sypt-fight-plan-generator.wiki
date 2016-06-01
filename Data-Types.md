@@ -51,7 +51,7 @@
 **Team**
 * (ID)
 * Name (max. 40 Characters)
-* Members \[Array of Participants\] (length between 2 and 4)
+* Members \[Array of Participants\] (length 2 or 3)
 
 **Jury**
 * (ID)
