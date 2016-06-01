@@ -1,4 +1,4 @@
-# Participant
+**Participant**
 * (ID)
 * FirstName
 * LastName
@@ -9,7 +9,7 @@
 * Food
 * YearOfGraduation
 
-# Juror
+**Juror**
 * (ID)
 * FirstName
 * LastName
@@ -20,7 +20,7 @@
 * PossibleChair
 * Type (0:postgraduate, 1:formerparticipant, 2:student, 3:coach, 4:industry)
 
-# Staff
+**Staff**
 * (ID)
 * FirstName
 * LastName
@@ -30,7 +30,7 @@
 * PossibleFA
 * Function
 
-# OtherPerson
+**OtherPerson**
 * (ID)
 * FirstName
 * LastName
@@ -38,56 +38,66 @@
 * Email
 * Food
 
-# Team
+**Team**
 * (ID)
 * Name (max. 40 Characters)
-* Members [Array of ParticipantByID] (length between 2 and 4)
+* Members [Array of Participants] (length between 2 and 4)
 
-# Jury
+**Jury**
 * (ID)
-* Chair [Single JurorByID]
-* Members [Array of JurorByID] (min: 4)
+* Chair [Single Juror]
+* Members [Array of Jurors] (min: 4)
 
-# Problem
+**Problem**
 * (ID)
 * Name
 * Description
 * Year
 * ProblemNumber (between 1 - 17)
 
-# Room
+**Room**
 * (ID)
 * Name
 * MaxNumberOfTeams
 * SuitableForLargeAudiences
 
-# Tournament
+**Tournament**
 * (ID)
 * Year
 * StartDate
 * EndDate
 * Venue
-* Rounds [Array of RoundByID] (usually 3)
+* Rounds [Array of Rounds] (usually 3)
 * FinalRound [Single Round]
+* ProblemAssignment [KeyValue]
 
-# TimeSlot
+**TimeSlot**
 * (ID)
 * StartDateTime
 * EndDateTime
 
-# Round
+**Round**
 * (ID)
-* Fights [Array of FightByID]
+* Fights [Array of Fights]
 * TimeSlots [KeyValue]
 * RoundNumber (Unqiue within tournament, starts at 1)
 * isFinal
 
-# Fight
+**Fight**
 * (ID)
-* Teams [Array of TeamByID] (2-4)
-* Stages [Array of StageByID] 
+* Teams [Array of Teams] (2-4)
+* Stages [Array of Stages] 
 * Jury [Single Jury]
 * Room [Single Room]
+* FightAssistant [Single Staff]
 
+**Stage**
+* (ID)
+* Reporter [Single Participant]
+* Opponent [Single Participant]
+* Reviewer [Single Participant]
+* ReporterGrades [KeyValue] (Key:JurorID, Value:1-10)
+* OpponentGrades [KeyValue] (Key:JurorID, Value:1-10)
+* ReviewerGrades [KeyValue] (Key:JurorID, Value:1-10)
 
 
