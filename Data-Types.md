@@ -85,7 +85,7 @@
 * JurorPresence  \[KeyValue\] (Key: Juror ID, Value: Array of TimeSlots)
 * StaffPresence  \[KeyValue\] (Key: Staff ID, Value: Array of TimeSlots)
 * Teams \[Array of Teams]
-* ProblemAssignment \[KeyValue\] (Key: Participant ID, Value: Problem ID)
+* ProblemAssignment \[KeyValue\] (Key: Participant ID, Value: Problem ID, unique problem within team)
 
 **TimeSlot**
 * (ID)
