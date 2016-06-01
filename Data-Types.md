@@ -19,6 +19,7 @@
 * Experience
 * PossibleChair
 * Type (0:postgraduate, 1:formerparticipant, 2:student, 3:coach, 4:industry)
+* ParticipantAffiliation \[Array of Participants\]
 
 **Staff**
 * (ID)
