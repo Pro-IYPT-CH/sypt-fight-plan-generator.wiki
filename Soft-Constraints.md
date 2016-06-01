@@ -9,3 +9,6 @@
 * A team should have different problems for opposition and review
 * A team should not have the same problem more than once for the opposition
 * A team should not have the same problem more than once for the review
+* Two teams should only be meet once (within a fight)
+* Two participants should only be meet once (within a stage)
+* Two teams from the same institution should never meet 
