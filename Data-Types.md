@@ -101,5 +101,3 @@
 * ReporterGrades [KeyValue] (Key:JurorID, Value:1-10)
 * OpponentGrades [KeyValue] (Key:JurorID, Value:1-10)
 * ReviewerGrades [KeyValue] (Key:JurorID, Value:1-10)
-
-
