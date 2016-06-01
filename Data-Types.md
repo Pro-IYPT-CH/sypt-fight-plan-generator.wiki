@@ -101,7 +101,7 @@
 
 **Fight**
 * (ID)
-* Teams [Array of Teams] (2 - 4)
+* Teams [Array of Teams] (two to four)
 * Stages [Array of Stages] 
 * Jury [Single Jury]
 * Room [Single Room]
